@@ -1,0 +1,20 @@
+# Part III / IV / V reference config: identical to baseline.yaml except epochs (100 -> 50), so each
+# experiment costs half a baseline. Every run compared against this reference uses this file plus exactly
+# one key=value override on the command line (see experiments/).
+
+model: yolo11n.pt
+epochs: 50
+imgsz: 640
+batch: 16
+patience: 50
+optimizer: SGD          # pinned (see baseline.yaml)
+lr0: 0.01
+lrf: 0.01
+momentum: 0.937
+weight_decay: 0.0005
+seed: 0
+deterministic: true
+workers: 8
+device: null
+plots: true
+save_period: 10
